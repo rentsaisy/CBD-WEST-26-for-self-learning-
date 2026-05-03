@@ -1,0 +1,1 @@
+We've set up a simple Excel spreadsheet with a "salary guessing game" — it's a bit of fun to see who knows what everyone makes. But here's the catch: there's a special hidden gift inside for someone very specific.

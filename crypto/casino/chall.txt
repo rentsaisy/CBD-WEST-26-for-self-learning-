@@ -1,0 +1,3 @@
+Starline Casino gives every guest a private randomness stream, and every round still prints a public ticket ID for audit review.
+
+Connect: nc crypto.cbd2026.cloud 1337

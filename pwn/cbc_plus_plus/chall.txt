@@ -1,0 +1,3 @@
+A C++ number manager exposes a suspicious swap routine.
+
+Connect: nc pwn.cbd2026.cloud 9999
